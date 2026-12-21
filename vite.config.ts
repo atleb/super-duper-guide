@@ -9,7 +9,7 @@ export default defineConfig({
   resolve: {
     /* shacdn -> tailwind */
     alias: {
-      "@": path.resolve(__dirname, "./src"),
+      "@": path.resolve(import.meta.dirname, "./src"),
     },
   },
 });
