@@ -2,7 +2,7 @@
 
 Made from baseline template with "HMR and some ESLint"
 
-Currently adjusted for Node 22.22 - update planned
+Use Node 26 (`nvm use`).
 
 `npm run dev` - local
 `npm run build` - static file host (or `npx serve`)
